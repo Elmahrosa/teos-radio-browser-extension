@@ -1,0 +1,6 @@
+body{width:300px;margin:0;padding:20px;box-sizing:border-box;text-align:center;background:#081529;color:#f4efe4;font:14px/1.7 Arial,"Cairo",sans-serif}
+h1{margin:8px 0 0;color:#d4af37;font-size:22px}
+p{margin:6px 0;color:#aeb9c5}
+.status{margin:14px 0;padding:12px;border:1px solid #d4af37;border-radius:4px}
+.status strong{color:#d4af37}
+a{display:block;margin:12px 0;padding:8px;background:#d4af37;color:#081529;text-decoration:none;font-weight:700;border-radius:3px}
